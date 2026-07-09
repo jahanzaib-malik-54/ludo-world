@@ -204,6 +204,69 @@ Room owner can configure the dice mode.
 - Socket.IO
 - MongoDB
 - Redis
+- JWT
+
+## Setup
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Install workspace packages:
+
+```bash
+npm install --workspaces
+```
+
+3. Start backend development server:
+
+```bash
+npm run dev:backend
+```
+
+4. Start frontend development server:
+
+```bash
+npm run dev:frontend
+```
+
+5. Start mobile project (Expo):
+
+```bash
+npm run dev:mobile
+```
+
+## Backend Details
+
+Backend lives in `backend/`.
+
+- `src/index.ts` starts Express and Socket.IO.
+- `src/routes.ts` registers API endpoints.
+- `src/controllers/` contains request handlers.
+- `src/services/` contains business logic.
+- `src/models/` contains Mongoose schemas.
+
+## Frontend Details
+
+Frontend lives in `frontend/`.
+
+- `src/App.tsx` contains the main React app.
+- `src/main.tsx` mounts the application.
+- `src/styles.css` defines the base theme.
+
+## Mobile Details
+
+Mobile lives in `mobile/`.
+
+- `src/App.tsx` is the Expo entry screen.
+- `app.json` configures the Expo project.
+- Node.js
+- Express
+- Socket.IO
+- MongoDB
+- Redis
 - JWT Authentication
 
 ## Notifications

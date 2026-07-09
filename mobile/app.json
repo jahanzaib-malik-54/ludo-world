@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "LudoVerse Mobile",
+    "slug": "ludo-verse-mobile",
+    "version": "0.1.0",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "50.3.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#0c1220" } }
+  }
+}

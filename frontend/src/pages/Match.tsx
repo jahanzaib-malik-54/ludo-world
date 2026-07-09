@@ -245,8 +245,11 @@ export default function Match() {
             )}
           </div>
           {isUserTurn && gameState.lastDice && (
-            <div>
+            <div className="move-panel">
               <h3>Move a Token</h3>
+              <p className="move-hint">
+                Choose a token that can move with the current roll of {gameState.lastDice.join(" + ")}.
+              </p>
               <label htmlFor="token-select" className="sr-only">
                 Choose token to move
               </label>
@@ -261,10 +264,12 @@ export default function Match() {
                   </option>
                 ))}
               </select>
-              <button onClick={handleMove}>Move Token</button>
-              <button onClick={handleEndTurn} type="button">
-                End Turn
-              </button>
+              <div className="action-buttons">
+                <button onClick={handleMove}>Move Token</button>
+                <button onClick={handleEndTurn} type="button">
+                  End Turn
+                </button>
+              </div>
             </div>
           )}
         </>
